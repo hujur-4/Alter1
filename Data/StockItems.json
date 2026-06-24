@@ -1,0 +1,21 @@
+[
+  {
+    "LedgerName": "New Ledger Name",
+    "LedgerParentName": "Sundry Debtors",
+    "PartyGSTIN": "37ABCDE1234F1Z5",
+    "InvoiceNo": "INV002",
+    "InvoiceDate": "2026-06-25",
+    "InvoiceStateCode": "37",
+    "pk": 1,
+    "StockItemName": "KeshavSoft Updated",
+    "StockItemReservedName": "Reserved",
+    "StockItemType": "Type",
+    "StockParentName": "Parent",
+    "StockCategory": "Category",
+    "StockGstApplicable": "Yes",
+    "StockGstTypeOfSupply": "Goods",
+    "StockBaseUnits": "Nos",
+    "sgstRate": "9",
+    "cgstRate": "9"
+  }
+]
